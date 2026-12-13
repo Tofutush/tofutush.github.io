@@ -156,9 +156,9 @@ Soooorrrry I'm bad at thinking up words that contain these letters but not any l
 
 The medial form is a bit similar to F, but note that the turns here are sharper, while F's are completely a circle.
 
-<span class="ug">يىغ، يېغىن، ئېغىز، ئېغىر، قىزغىن، قىرغىز</span>
+<span class="ug">يىغ، يىغىن، ئېغىز، ئېغىر، قىزغىن، قىرغىز</span>
 
-(yigh (collect), yëghin (meeting), ëghiz (mouth), ëghir (important), qizghin (passionate), qirghiz (Kyrgyz))
+(yigh (collect), yighin (meeting), ëghiz (mouth), ëghir (important), qizghin (passionate), qirghiz (Kyrgyz))
 
 ### X, ZH, CH
 
@@ -316,9 +316,9 @@ Generally stroke order doesn't matter as much as it does in say Chinese, but it'
 
 Arabic (ironically) numerals are written left-to-right still. So yes it's a left-to-right segment inside what's an otherwise right-to-left text.
 
-مەن 328,639 كومپيۇتېر يېرىم.
+مەن 328,639 كومپيۇتېر يېدىم.
 
-(men 328,639 kompyutër yërim.)
+(men 328,639 kompyutër yëdim.)
 
 So the number would be read left-to-right, a mere 300 thousand computers eaten, and not 900 thousand. That would be absurd.
 

@@ -1,16 +1,24 @@
 @font-face {
-	font-family: Lexend;
-	src: local(Lexend), url(/fonts/Lexend.ttf);
+	font-family: lexend;
+	src: local(Lexend),
+		url(/fonts/Lexend.ttf);
 }
 
 @font-face {
 	font-family: lxgw;
-	src: url(/fonts/LXGWWenKai-Regular.ttf);
+	src: local(霞鹭文楷),
+		url(/fonts/LXGWWenKai-Regular.ttf);
+	ascent-override: 80%;
+	descent-override: 20%;
 }
 
 @font-face {
 	font-family: noto sans arabic;
-	src: url(/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf);
+	src: local(Noto Sans Arabic),
+		url(/fonts/NotoSansArabic-VariableFont_wdth\,wght.ttf);
+	size-adjust: 120%;
+	ascent-override: 80%;
+	descent-override: 20%;
 }
 
 @font-face {
