@@ -70,24 +70,18 @@ hr {
 	opacity: .3;
 }
 
-#header {
+& nav {
 	background-color: var(--header);
-	display: flex;
 	padding: 1rem;
-	justify-content: space-between;
-	align-items: center;
 	user-select: none;
-	position: sticky;
-	top: 0;
-	z-index: 2;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	justify-content: center;
 
-	& a {
+	& a,
+	& a:visited {
 		color: #fff9f2;
-	}
-
-	& .nav {
-		display: flex;
-		gap: 2rem;
 	}
 }
 
@@ -139,9 +133,9 @@ h4 {
 }
 
 main {
-	margin: 1em auto;
+	margin: auto;
 	max-width: 800px;
-	padding: 0 1em;
+	padding: 2em;
 
 	& .footnote-ref {
 		vertical-align: baseline;

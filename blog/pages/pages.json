@@ -1,5 +1,0 @@
-{
-    "layout": "page-layout.vto",
-    "tags": "pages",
-    "permalink": "pages/{{ title |> slug }}.html"
-}

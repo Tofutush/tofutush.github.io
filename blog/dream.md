@@ -1,5 +1,7 @@
 ---
+layout: page-layout.vto
 title: Dream log
+permalink: "dream/"
 ---
 
 Decided to keep one of these. Don't expect it to be updated a lot, since I usually forget my dreams as soon as I wake up. But in case I don't, then I'll write them down here! Dates are the date when I woke up from the dream. Beware, insanity ahead!

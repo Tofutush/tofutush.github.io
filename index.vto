@@ -3,12 +3,6 @@ layout: layout.vto
 title: Home
 ---
 
-<section class="pages">
-	{{ for p of collections.pages |> sortPages }}
-		<a href="{{ p.url }}">{{ p.data.title }}</a>
-	{{ /for }}
-	<a href="https://tofutush.leprd.space/microblog/">Microblog</a>
-</section>
 {{ for index, year of collections.posts |> groupByYear }}
 	{{ if index == 0 }}
 		<h2>{{ year[0] }}</h2>
@@ -26,5 +20,3 @@ title: Home
 		</details>
 	{{ /if }}
 {{ /for }}
-
-<p><a href="/The-Iron-Ragdoll">The Iron Ragdoll</a>, my paracosm!</p>
