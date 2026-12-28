@@ -1,22 +1,12 @@
 ---
 layout: layout.vto
-pagination:
-  data: collections
-  size: 1
-  alias: tag
-  filter:
-    - pages
-    - posts
-    - all
-permalink: "/tag/{{ tag }}.html"
-eleventyComputed:
-  title: "Tag: {{ tag }}"
+title: Tags
 ---
-<h1>Posts tagged: {{ tag }}</h1>
-<div class="grid">
-	{{ for p of collections[tag] |> sortPosts }}
-		<span class="date">{{ p.data.date |> formatDate }}</span>
-		<span><a href="{{ p.url }}">{{ p.data.title }}</a></span>
+<h1>Tags</h1>
+<ul>
+	{{ for t of Object.keys(collections).sort((a, b) => collections[b].length - collections[a].length) }}
+		{{ if t != 'pages' && t != 'posts' && t != 'all' }}
+			<li><a href="{{ t }}">{{ t }}</a> ({{ collections[t].length }})</li>
+		{{ /if }}
 	{{ /for }}
-</div>
-<p><a href="/tag/">All tags</a></p>
+</ul>

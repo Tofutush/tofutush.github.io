@@ -316,7 +316,7 @@ Hmm for the main 4 (Sparky, Qibli, Sky, Firecrackers) and Harmony and Sugarcane,
 
 6. Pick an OC story or universe of yours. What question is this story trying to answer?
 
-Some of them are simple. [Poker Spies](https://tofutush.neocities.org/stories/poker-spies/) is, what if TIR does Double Cross. [The Gambit Five](https://tofutush.neocities.org/stories/the-gambit-five/) is, what if TIR does Cambridge Five. I think Harmony and Sugarcane's overall arc ([Spy School](https://tofutush.neocities.org/stories/tag/spy-school/)) has a more profound question about the price of loyalty; personal agency / free will; child indoctrination; or something like that, but it's hard to articulate and I feel like I'm just listing out themes ATP LOL.
+Some of them are simple. [Poker Spies](https://tofutush.neocities.org/stories/poker-spies/) is, what if TIR does Double Cross. [The Gambit Five](https://tofutush.neocities.org/stories/the-gambit-five/) is, what if TIR does Cambridge Five. I think Harmony and Sugarcane's overall arc ([Spy School](https://tofutush.neocities.org/stories/tags/spy-school/)) has a more profound question about the price of loyalty; personal agency / free will; child indoctrination; or something like that, but it's hard to articulate and I feel like I'm just listing out themes ATP LOL.
 
 7. Which aspect of yourself appears in your villains but rarely in your protagonists?
 
@@ -330,7 +330,7 @@ Goose probably. Can't say much without outing myself as a freak. But just in gen
 
 Sparky: "Yeah whatever the fuck."
 
-## PART V: FINAL QUESTION:
+## PART V: FINAL QUESTION
 
 1. Years from now when you are old and grey, long after you've forgotten details, abandoned projects, and your desk is littered with unfinished drafts…one OC remains beside you. Who is it? Why were they the one that stayed?
 
